@@ -1,3 +1,26 @@
 baseURL: "https://willverv.github.io/website-test/"
 languageCode: "en-us"
 title: "Ocean Physics and Modelling Group"
+theme: "PaperMod"
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+
+menu:
+  main:
+    - name: Home
+      url: /
+      weight: 10
+    - name: Courses
+      url: /public_html/courses/
+      weight: 20
+    - name: Research
+      url: /public_html/research/
+      weight: 30
+    - name: People
+      url: /public_html/people/
+      weight: 40
