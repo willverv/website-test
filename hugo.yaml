@@ -1,5 +1,5 @@
 baseURL: "https://willverv.github.io/website-test/"
-languageCode: "en-us"
+locale: "en-us"
 title: "Ocean Physics and Modelling Group"
 theme: "PaperMod"
 
@@ -21,6 +21,6 @@ menu:
     - name: Research
       url: /public_html/research/
       weight: 30
-    - name: People
+    - name: Team
       url: /public_html/people/
       weight: 40
